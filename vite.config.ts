@@ -1,6 +1,7 @@
 import path from "path";
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
+// Linhas abaixo comentadas para Vercel
 // import { cloudflare } from "@cloudflare/vite-plugin";
 // import { mochaPlugins } from "@getmocha/vite-plugins";
 
@@ -15,7 +16,7 @@ export default defineConfig({
   },
   resolve: {
     alias: {
-      "@": path.resolve(__dirname, "./src"),
+      "@": path.resolve(__dirname, "./src"), // Corrigido para __dirname (dois underscores)
     },
   }
 });
